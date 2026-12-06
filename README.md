@@ -1,12 +1,12 @@
 <div align="center">
   <h1>Ankit Sanjyal</h1>
-  <p><strong>ML and data engineer in Kathmandu</strong><br>
-  Data pipelines · LLM and RAG systems · machine learning that is measured before it ships</p>
+  <p><strong>AI/ML researcher in Kathmandu · models and fintech</strong><br>
+  Model fine-tuning · inference and evaluation · AI product integration · data systems</p>
 
   <a href="https://ankitsanjyal.github.io"><img src="https://img.shields.io/badge/Portfolio-12100E?style=for-the-badge&logo=github&logoColor=white" /></a>
   <a href="https://huggingface.co/AnkitSanjyal"><img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" /></a>
   <a href="https://linkedin.com/in/ankit-sanjyal"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:asanjyal82@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="mailto:asanjyal26@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://arxiv.org/search/?searchtype=all&query=Ankit+Sanjyal"><img src="https://img.shields.io/badge/arXiv-B31B1B?style=for-the-badge&logo=arxiv&logoColor=white" /></a>
 </div>
 
@@ -14,15 +14,45 @@
 
 ### About
 
-I build data pipelines, LLM and RAG systems, and machine learning models, and I measure whether they work before I call them done.
+I build and evaluate AI and machine-learning systems, with a focus on model research, training and fine-tuning, efficient inference, rigorous evaluation, and the data systems needed to move models into real products.
 
-- **Industry:** a year and a half as a data consultant at Decision Foundry, building dbt pipelines into Amazon Redshift, tuning SQL on 1 TB+ tables (40% faster retrieval), and shipping 25+ client dashboards.
+- **Current work:** AI/ML Researcher at [System One Models](https://systemonemodels.ai/), researching, building and fine-tuning AI/ML models from datasets and evaluation through inference optimization and commercialization.
+- **Fintech work:** AI/ML Researcher at [Gilver.ai](https://www.gilver.ai/), building and integrating AI/ML into fintech products, including data pipelines, monitoring, retraining, governance, explainability, auditability and technical documentation.
+- **Industry:** spent a year and a half as a data consultant at Decision Foundry, building dbt pipelines into Amazon Redshift, tuning SQL on 1 TB+ tables (40% faster retrieval), and shipping 25+ client dashboards.
 - **Production:** led MAESTRO at Fordham, an AI lecture generation system now running in production for university courses.
 - **Education:** M.S. Data Science, Fordham University (May 2026). Four arXiv preprints and a published LLM evaluation study along the way.
 
-Back in Kathmandu and looking for **ML engineer, AI engineer, data scientist and data engineer** roles.
+My work spans model development, AI engineering, evaluation and fintech systems. The portfolio organizes projects by capability: fine-tuning, model systems, AI products, data systems, fintech and evaluation.
 
 [Portfolio](https://ankitsanjyal.github.io) · [CV](https://docs.google.com/document/d/1iLOd3weF8ErrZbXsRrUp5AjiW-H7to-MsZ9Qjo1kETg/edit?usp=sharing)
+
+---
+
+### Current roles
+
+**AI/ML Researcher · [System One Models](https://systemonemodels.ai/)** · Full-time<br>
+Dec 2026 – Present · Kathmandu, Bagmati, Nepal · On-site
+
+Researching, building and fine-tuning AI/ML models, from datasets and evaluation to inference optimization and commercialization of System One Models. The role covers model development, architecture and inference optimization, dataset preparation and provenance, benchmarks, monitoring, technical documentation and product development.
+
+**AI/ML Researcher · [Gilver.ai](https://www.gilver.ai/)** · Full-time<br>
+Dec 2026 – Present · Kathmandu, Bagmati, Nepal
+
+Building and integrating AI/ML systems into fintech products, including data pipelines, monitoring, evaluation and retraining, model governance, explainability, auditability, data security and supporting technical documentation.
+
+### Model development and fine-tuning
+
+**[Laya x LaneRunner](https://github.com/ANKITSANJYAL/LayaxChess)** · Laya, fine-tuning, PyTorch, DAgger, calibration, latency
+
+Fine-tuned the Laya one-pass decision model to play a deterministic real-time three-lane runner using roughly 50,000 states labelled by an exact planner. Across 50 unseen levels, optimal-move accuracy increased from 66.8% to 99.6%, fatal moves fell from 25.9% to 0.2%, and median decision latency was 44 ms on Apple MPS with calibrated outputs. The study also reports its negative result: OOD levels still end in crashes, and slow thinking harms real-time play. [Interactive demo](https://ankitsanjyal.github.io/LayaxChess/) · [Report](https://github.com/ANKITSANJYAL/LayaxChess/blob/main/REPORT.md)
+
+**[Affect-Diff](https://github.com/ANKITSANJYAL/Multimodal-Emotion-Recognition)** · PyTorch Lightning, DDP, SLURM, Hydra, W&B
+
+Multi-GPU training on a SLURM cluster for multimodal emotion recognition: an 18% relative improvement over the strongest baseline on a heavily imbalanced dataset. [arXiv](https://arxiv.org/abs/2605.08252)
+
+**[NoPropagation](https://github.com/ANKITSANJYAL/NoPropagation)** · PyTorch
+
+A from-scratch implementation of a recent Oxford paper that trains without backpropagation: about 99% on MNIST and 76% on CIFAR-10.
 
 ---
 
@@ -41,12 +71,6 @@ Four Spark ML pipelines submitted to a three-node Hadoop and Spark cluster.
 
 **[DocGuard and CareerMatch](https://github.com/ANKITSANJYAL/AI-ATS-Detector)** · FastAPI, Next.js, PostgreSQL, Redis, Docker, Nginx
 Full-stack SaaS with a calibrated RoBERTa ensemble for sentence-level AI-text detection and ATS resume scoring. Async SQLAlchemy with Alembic migrations, Redis caching and rate limiting, Docker Compose, and unit, integration and contract tests in CI.
-
-**[Affect-Diff](https://github.com/ANKITSANJYAL/Multimodal-Emotion-Recognition)** · PyTorch Lightning, DDP, SLURM, Hydra, W&B
-Multi-GPU training on a SLURM cluster for multimodal emotion recognition: an 18% relative improvement over the strongest baseline on a heavily imbalanced dataset. [arXiv](https://arxiv.org/abs/2605.08252)
-
-**[NoPropagation](https://github.com/ANKITSANJYAL/NoPropagation)** · PyTorch
-A from-scratch implementation of a recent Oxford paper that trains without backpropagation: about 99% on MNIST and 76% on CIFAR-10.
 
 ### AI engineering
 
@@ -81,7 +105,7 @@ Estimates whether momentum causes next-day S&P 500 returns rather than merely co
 |---|---|
 | **Languages** | Python, SQL, TypeScript, Bash |
 | **Data** | PySpark, Hadoop, dbt, Amazon Redshift, DuckDB, Parquet, PostgreSQL, pgvector, MongoDB, Neo4j, Redis, Tableau |
-| **ML** | PyTorch, PyTorch Lightning, Hugging Face Transformers and Diffusers, scikit-learn, vLLM |
+| **ML** | PyTorch, PyTorch Lightning, Hugging Face Transformers and Diffusers, scikit-learn, vLLM, fine-tuning, DAgger, calibration |
 | **LLM apps** | LangGraph, LangChain, CrewAI, MCP, RAG, LLM evaluation |
 | **Serving and infra** | FastAPI, Flask, Docker, Nginx, GitHub Actions, SLURM, Weights & Biases, Hydra |
 
@@ -99,4 +123,4 @@ Completed BlueDot Impact's Technical AI Safety course and project, and the ARENA
 
 ### Contact
 
-Open to ML, AI and data roles in Kathmandu. [asanjyal82@gmail.com](mailto:asanjyal82@gmail.com) · [ankitsanjyal.github.io](https://ankitsanjyal.github.io)
+For collaboration, research and engineering conversations: [asanjyal26@gmail.com](mailto:asanjyal26@gmail.com) · [ankitsanjyal.github.io](https://ankitsanjyal.github.io) · [LinkedIn](https://linkedin.com/in/ankit-sanjyal)
